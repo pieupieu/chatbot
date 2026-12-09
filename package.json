@@ -1,0 +1,14 @@
+{
+  "name": "chatbot",
+  "version": "0.1.1",
+  "private": true,
+  "description": "全向助手源码工作区：DSH 主插件与媒体工具",
+  "workspaces": [
+    "packages/dsh-assist",
+    "packages/dsh-assist-media"
+  ],
+  "scripts": {
+    "check": "node --check packages/dsh-assist/client.js && node --check packages/dsh-assist/index.js && node --check packages/dsh-assist/memory.js && node --check packages/dsh-assist/settings.js && node --check packages/dsh-assist-media/index.js",
+    "pack:plugins": "npm pack --workspaces"
+  }
+}

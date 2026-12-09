@@ -1,0 +1,33 @@
+# Dependencies and generated packages
+node_modules/
+**/node_modules/
+dist/
+*.tgz
+*.zip
+
+# Local runtime data and conversation histories
+**/data/
+**/logs/
+*.log
+**/wechat-incoming/
+**/wechat-outgoing/
+**/.venv/
+**/__pycache__/
+*.py[cod]
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.token
+.credentials.yaml
+.credentials.yml
+*.local.json
+*.local.yml
+*.local.yaml
+
+# Editor/OS metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,14 @@
+{
+  "name": "dsh-assist-media",
+  "version": "0.1.1",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "description": "Media tools for the 全向助手: generate images and read images via OpenRouter",
+  "files": [
+    "index.js"
+  ]
+}
