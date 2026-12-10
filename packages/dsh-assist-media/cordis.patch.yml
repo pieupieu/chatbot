@@ -1,0 +1,4 @@
+# 生图/识图与主插件共用 DSH_ASSIST_DATA_DIR 或默认数据目录。
+- insert:
+    - id: dsh-assist-media
+      name: dsh-assist-media

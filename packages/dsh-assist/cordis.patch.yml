@@ -1,7 +1,5 @@
-# Inserts the dsh-assist row: 全向助手主插件（微信收发、群观察、人物档案、按消息选模型）。
+# 全向助手：目录由显式配置、共享环境变量或迁移默认值解析。
 - insert:
     - id: dsh-assist
       name: dsh-assist
-      config:
-        dataDir: F:/dsh/机器人/assist/data
-        workspace: F:/dsh/机器人/assist/room
+      config: {}

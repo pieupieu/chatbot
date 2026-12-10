@@ -1,6 +1,6 @@
 {
   "name": "dsh-assist-media",
-  "version": "0.1.1",
+  "version": "0.3.0",
   "type": "module",
   "main": "index.js",
   "exports": {
@@ -9,6 +9,12 @@
   },
   "description": "Media tools for the 全向助手: generate images and read images via OpenRouter",
   "files": [
-    "index.js"
-  ]
+    "index.js",
+    "cordis.patch.yml"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
 }

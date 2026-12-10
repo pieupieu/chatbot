@@ -1,7 +1,7 @@
 {
   "name": "dsh-assist",
-  "version": "0.1.1",
-  "description": "全向助手：微信收发、群观察、人物档案、群聊天框、模型路由（dsh-assist）",
+  "version": "0.3.0",
+  "description": "全向助手：单一人格、混合记忆、自主群聊参与、微信消息与媒体编排",
   "type": "module",
   "main": "index.js",
   "exports": {
@@ -9,10 +9,7 @@
     "./client": "./client.js"
   },
   "files": [
-    "index.js",
-    "memory.js",
-    "settings.js",
-    "client.js",
+    "*.js",
     "cordis.patch.yml",
     "README.md"
   ],
